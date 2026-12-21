@@ -1,6 +1,6 @@
 {
   "currentBeta": null,
-  "currentVersion": "2.3000.1060071175-alpha",
+  "currentVersion": "2.3000.1060152309-alpha",
   "versions": [
     {
       "version": "2.3000.1018991355-alpha",
@@ -4741,7 +4741,13 @@
       "beta": false,
       "released": "2026-12-20T08:52:57.407Z",
       "expire": "2027-02-20T08:52:57.407Z"
+    },
+    {
+      "version": "2.3000.1060152309-alpha",
+      "beta": false,
+      "released": "2026-12-21T08:53:01.661Z",
+      "expire": "2027-02-21T08:53:01.661Z"
     }
   ],
-  "currentAlpha": "2.3000.1060071175-alpha"
+  "currentAlpha": "2.3000.1060152309-alpha"
 }
